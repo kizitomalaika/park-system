@@ -1,4 +1,3 @@
-
 # ParkEase – Integrated Parking & Vehicle Services Management System
 
 ## Project Overview
@@ -40,13 +39,13 @@ The Parking Management module is the core module of ParkEase.
 
 ### Parking Charges
 
-| Vehicle Type | Day | Night | Less Than 3 Hours |
-|---|---|---|---|
-| Truck | UGX 5,000 | UGX 10,000 | UGX 2,000 |
-| Personal Car | UGX 3,000 | UGX 2,000 | UGX 2,000 |
-| Taxi | UGX 3,000 | UGX 2,000 | UGX 2,000 |
-| Coaster | UGX 4,000 | UGX 2,000 | UGX 3,000 |
-| Boda-boda | UGX 2,000 | UGX 2,000 | UGX 1,000 |
+| Vehicle Type | Day       | Night      | Less Than 3 Hours |
+| ------------ | --------- | ---------- | ----------------- |
+| Truck        | UGX 5,000 | UGX 10,000 | UGX 2,000         |
+| Personal Car | UGX 3,000 | UGX 2,000  | UGX 2,000         |
+| Taxi         | UGX 3,000 | UGX 2,000  | UGX 2,000         |
+| Coaster      | UGX 4,000 | UGX 2,000  | UGX 3,000         |
+| Boda-boda    | UGX 2,000 | UGX 2,000  | UGX 1,000         |
 
 ### Sign-Out Features
 
@@ -265,16 +264,17 @@ parkease/
 # Authors
 
 Sarah Mirembe
-Angella Kizito Namiiro
+Angella  Namiiro
 Brendalyn Musoki
 Brian Gita Asiimwe
 
 ---
 
-sample logins 
+sample logins
 Admin
-Username-abgita
-Password: Asante@26
+ Superuser
+ username:anamiiro
+ pwd:kizito@890
 
 service attendant
 Username- smirembe
@@ -283,10 +283,15 @@ password- Mirembe@26found
 username-akizito
 password - Namiiro@26
 
-Parking attendant 
+Parking attendant 1
 username - bmusoki
 Password -brenda
+
+Parking attendant 2
+username - abgita
+Password -Asante@26
 
 # License
 
 2026 May This project is developed for educational and academic purposes.
+```
